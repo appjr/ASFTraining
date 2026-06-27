@@ -1,0 +1,15 @@
+# Datasets — large and fully regenerable by the code (auto-downloaded on first run)
+data/
+raw/
+references/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
